@@ -21,7 +21,6 @@ sddm-greeter --test-mode --theme /usr/share/sddm/themes/<theme-folder-name>
 ```
 [Theme]
 Current=<theme-folder-name>
-
 ```
 ## Note
 
@@ -34,5 +33,4 @@ property string username: ""
 ```
   if (filename !== "plasmawayland.desktop")
   return
-```
 ```
